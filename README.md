@@ -1,7 +1,3 @@
-# My Medical Calculator — Experimental Trial
-
-This branch is for GitHub learning only.
-
 # MDTools — Free Clinical Calculators & Medical References
 
 [![Website](https://img.shields.io/badge/website-mdtools.org-blue)](https://mdtools.org)
